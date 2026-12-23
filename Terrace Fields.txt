@@ -1,0 +1,513 @@
+Terrace Fields
+
+Sample correctness case 1
+3 0 0
+4 1 1
+9 1 1
+6 1 1
+
+Output
+5
+
+Sample correctness case 2
+2 2 0
+8 20 1
+3 20 1
+
+Output
+5
+
+Correctness case 1
+5 0 1000000000
+1 2 3
+2 1 1
+3 4 2
+4 1 5
+5 3 3
+
+Output
+15
+
+Correctness case 2
+6 2 1
+2 5 1
+4 1 4
+12 4 4
+10 4 2
+1 4 1
+6 4 5
+
+Output
+46
+
+Correctness case 3
+7 1 3
+1 2 2
+11 3 5
+8 4 1
+5 7 7
+11 9 8
+8 1 1
+11 8 6
+
+Output
+56
+
+Correctness case 4
+8 0 2
+7 19 18
+4 12 20
+15 19 3
+19 1 16
+8 18 8
+6 16 18
+17 16 13
+20 5 8
+
+Output
+509
+
+Edge case 1
+1 0 0
+5 3 4
+
+Output
+0
+
+Edge case 2
+4 3 3
+2 1 1
+5 1 1
+3 1 1
+6 1 1
+
+Output
+0
+
+Performance case 1
+6 0 0
+0 20 20
+1000000000 20 20
+0 20 20
+1000000000 20 20
+0 20 20
+1000000000 20 20
+
+Output
+60000000000
+
+Performance case 2
+10 3 2
+15 10 4
+25 16 5
+5 3 1
+25 18 10
+3 8 17
+34 12 9
+11 4 9
+13 1 9
+17 7 6
+19 10 12
+
+Output
+388
+
+========================================
+
+Skip One Task
+
+Sample correctness case 1
+4 3
+2 8 3 8
+1 2
+2 3
+3 4
+
+Output
+13 2
+
+Sample correctness case 2
+5 4
+6 1 2 3 4
+2 1
+3 1
+4 1
+5 1
+
+Output
+4 1
+
+Correctness case 1
+4 4
+1 5 5 1
+1 2
+1 3
+2 4
+3 4
+
+Output
+6 1
+
+Correctness case 2
+6 6
+9 1 7 4 7 1
+2 4
+3 2
+6 2
+3 6
+2 5
+2 1
+
+Output
+11 3
+
+Correctness case 3
+7 9
+11 9 4 8 5 8 9
+2 5
+7 4
+2 6
+7 6
+1 6
+7 2
+5 6
+4 6
+3 4
+
+Output
+22 7
+
+Correctness case 4
+8 10
+12 8 9 14 9 8 7 11
+3 5
+3 2
+1 3
+3 7
+1 6
+8 7
+6 3
+8 4
+6 8
+1 4
+
+Output
+33 1
+
+Edge case 1
+1 0
+5
+
+Output
+0 1
+
+Edge case 2
+3 0
+4 9 6
+
+Output
+6 2
+
+Performance case 1
+5 4
+1000000000 1000000000 1000000000 1000000000 1000000000
+5 4
+4 3
+3 2
+2 1
+
+Output
+4000000000 1
+
+Performance case 2
+10 14
+30 1 27 21 26 9 26 9 7 6
+9 1
+8 10
+10 6
+1 7
+9 7
+3 2
+7 5
+7 4
+1 4
+1 8
+3 7
+9 2
+3 4
+3 6
+
+Output
+63 7
+
+
+
+
+
+
+
+
+
+
+Rooftop Tanks
+
+Sample correctness case 1
+3 2
+4 4 4
+4 4 4
+1 3 2
+2 2 10
+
+Output
+3 6
+1 10
+
+Sample correctness case 2
+4 3
+9 9 9 9
+5 5 5 5
+1 4 4
+1 4 5
+2 3 9
+
+Output
+0 0
+4 4
+2 10
+
+Correctness case 1
+5 3
+3 8 1 6 2
+0 0 0 0 0
+1 1 5
+5 5 5
+3 3 1
+
+Output
+1 2
+1 3
+0 0
+
+Correctness case 2
+6 4
+10 2 8 5 1 1
+2 2 7 5 1 1
+1 3 7
+2 5 8
+5 5 3
+5 6 10
+
+Output
+2 13
+4 31
+1 3
+2 20
+
+Correctness case 3
+7 5
+11 5 13 2 3 18 4
+5 4 0 2 1 1 0
+4 7 2
+2 2 17
+4 4 18
+1 2 20
+6 6 18
+
+Output
+1 2
+1 16
+1 18
+2 33
+1 1
+
+Correctness case 4
+8 6
+4 6 7 3 4 12 1 2
+1 1 3 3 0 7 1 1
+7 8 6
+7 7 15
+4 4 8
+7 8 12
+2 7 8
+2 8 2
+
+Output
+2 11
+1 15
+1 8
+2 23
+6 30
+3 5
+
+Edge case 1
+1 1
+1
+0
+1 1 1
+
+Output
+0 0
+
+Edge case 2
+1 2
+5
+5
+1 1 0
+1 1 3
+
+Output
+0 0
+1 3
+
+Performance case 1
+5 2
+1000000000 1000000000 1000000000 1000000000 1000000000
+1000000000 1000000000 1000000000 1000000000 1000000000
+1 5 1000000000
+2 4 999999999
+
+Output
+5 5000000000
+3 2999999997
+
+Performance case 2
+10 8
+37 3 28 31 37 1 14 30 32 18
+10 0 16 31 20 0 3 30 23 1
+7 8 38
+6 9 26
+5 10 16
+8 8 43
+5 10 23
+3 10 49
+4 7 39
+7 7 37
+
+Output
+2 65
+4 83
+4 43
+1 43
+6 83
+8 325
+4 127
+1 26
+
+========================================
+
+Toll Stamps
+
+Sample correctness case 1
+3 3 1
+1 2 4
+2 3 9
+1 3 6
+
+Output
+4
+
+Sample correctness case 2
+2 3 2
+1 2 9
+2 1 4
+1 2 6
+
+Output
+4
+
+Correctness case 1
+4 3 10
+1 2 5
+2 3 5
+3 4 5
+
+Output
+15
+
+Correctness case 2
+5 6 1
+1 5 18
+2 4 8
+4 2 12
+2 3 8
+1 2 8
+3 5 15
+
+Output
+16
+
+Correctness case 3
+6 8 2
+2 5 17
+3 5 12
+2 4 18
+4 5 15
+1 3 17
+6 3 9
+4 6 2
+1 2 1
+
+Output
+5
+
+Correctness case 4
+7 10 3
+1 2 19
+2 3 8
+5 7 11
+3 4 1
+1 2 9
+4 5 20
+4 2 6
+3 6 11
+5 6 18
+3 1 19
+
+Output
+28
+
+Edge case 1
+2 1 1
+1 2 7
+
+Output
+7
+
+Edge case 2
+4 2 2
+1 2 5
+3 4 6
+
+Output
+-1
+
+Performance case 1
+6 5 4
+1 2 1000000000
+2 3 1000000000
+3 4 1000000000
+4 5 1000000000
+5 6 1000000000
+
+Output
+4000000000
+
+Performance case 2
+10 14 3
+7 9 6
+5 7 39
+5 1 22
+7 9 43
+2 4 25
+6 8 33
+9 6 16
+8 10 12
+4 9 16
+1 2 31
+4 5 18
+5 6 6
+2 3 36
+5 3 20
+
+Output
+52

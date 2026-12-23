@@ -1,0 +1,173 @@
+===== Skip One Task =====
+Divya manages a project with [b]N[/b] tasks, numbered 1 to [b]N[/b]. Task [b]i[/b] takes [b]t&#91;i&#93;[/b] days. There are also [b]M[/b] rules, and each rule ([b]u[/b], [b]v[/b]) says that task [b]u[/b] must be finished before task [b]v[/b] can start. The rules never form a cycle.
+Her team is large, so any number of tasks can run at the same time. The project starts on day 0, and every task starts as soon as all the tasks that must come before it are finished. The project time is the time when the last task is finished.
+Divya has money to outsource exactly one task. The outsourced task takes 0 days instead of [b]t&#91;i&#93;[/b], but all the rules still apply: it still waits for the tasks before it, and the tasks after it still wait for it.
+Find the smallest possible project time, and the task she should outsource to get it. If several tasks give the same smallest time, choose the one with the smallest number.
+
+[b]Input Format:[/b]
+The first line contains two integers [b]N[/b] and [b]M[/b].
+The second line contains [b]N[/b] integers [b]t[1][/b], [b]t[2][/b], ..., [b]t[N][/b].
+Each of the next [b]M[/b] lines contains two integers [b]u[/b] and [b]v[/b], meaning task [b]u[/b] must be finished before task [b]v[/b] can start.
+[b]The input format will be read from the STDIN by the candidate.[/b]
+
+[b]Output Format:[/b]
+Print two integers separated by a space: the smallest possible project time, and the number of the task to outsource.
+[b]The output will be matched to the candidate&#39;s output printed on the STDOUT.[/b]
+
+[b]Constraints:[/b][ul][li]1 &le; [b]N[/b] &le; 2 * 10[sup]5[/sup][/li][li]0 &le; [b]M[/b] &le; 2 * 10[sup]5[/sup][/li][li]1 &le; [b]t&#91;i&#93;[/b] &le; 10[sup]9[/sup][/li][li]1 &le; [b]u[/b], [b]v[/b] &le; [b]N[/b], [b]u[/b] &ne; [b]v[/b][/li][li]All [b]M[/b] rules are different, and they do not form a cycle.[/li][/ul]
+[b]Example:[/b]
+[b]Input:[/b]
+4 3
+4 3 7 5
+1 2
+1 3
+2 4
+[b]Output:[/b]
+8 1
+[b]Explanation:[/b]
+Without outsourcing, the chain 1 -&gt; 2 -&gt; 4 takes 4 + 3 + 5 = 12 days and the chain 1 -&gt; 3 takes 4 + 7 = 11 days, so the project takes 12 days. Outsourcing task 1 makes the chains 8 and 7, so the time is 8. Outsourcing task 2 gives 9 and 11, so the time is 11. Outsourcing task 3 gives 12 and 4, so the time is 12. Outsourcing task 4 gives 7 and 11, so the time is 11. Task 3 is the longest task, but outsourcing it does not help at all. Answer = [b]8 1.[/b]
+[b]Sample Input[/b]
+4 2
+3 4 5 2
+1 2
+3 4
+[b]Sample Output[/b]
+7 1
+
+
+===== Terrace Fields =====
+Karan owns [b]N[/b] fields in a row on a hillside, numbered 1 to [b]N[/b] from left to right. Field [b]i[/b] has a height of [b]h&#91;i&#93;[/b] metres. He wants to change some heights so that his tractor can drive from field 1 to field [b]N[/b].
+The tractor goes from each field [b]i[/b] to field [b]i[/b] + 1. It can climb at most [b]R[/b] metres and go down at most [b]D[/b] metres in one such step. So if [b]g[1][/b], [b]g[2][/b], ..., [b]g[N][/b] are the final heights, then for every [b]i[/b] from 1 to [b]N[/b] - 1:[ol][li][b]g&#91;i + 1&#93;[/b] - [b]g&#91;i&#93;[/b] must be at most [b]R[/b].[/li][li][b]g&#91;i&#93;[/b] - [b]g&#91;i + 1&#93;[/b] must be at most [b]D[/b].[/li][/ol]
+The soil is different in every field. Raising field [b]i[/b] by 1 metre costs [b]p&#91;i&#93;[/b] rupees, and lowering field [b]i[/b] by 1 metre costs [b]q&#91;i&#93;[/b] rupees. Each height can be changed by any whole number of metres, or left as it is.
+Find the minimum total cost to make the whole drive possible.
+
+[b]Input Format:[/b]
+The first line contains three integers [b]N[/b], [b]R[/b] and [b]D[/b].
+Each of the next [b]N[/b] lines contains three integers [b]h&#91;i&#93;[/b], [b]p&#91;i&#93;[/b] and [b]q&#91;i&#93;[/b] for field [b]i[/b], in order from field 1 to field [b]N[/b].
+[b]The input format will be read from the STDIN by the candidate.[/b]
+
+[b]Output Format:[/b]
+Print one integer, the minimum total cost.
+[b]The output will be matched to the candidate&#39;s output printed on the STDOUT.[/b]
+
+[b]Constraints:[/b][ul][li]1 &le; [b]N[/b] &le; 2 * 10[sup]5[/sup][/li][li]0 &le; [b]R[/b], [b]D[/b] &le; 10[sup]9[/sup][/li][li]0 &le; [b]h&#91;i&#93;[/b] &le; 10[sup]9[/sup][/li][li]1 &le; [b]p&#91;i&#93;[/b], [b]q&#91;i&#93;[/b] &le; 20[/li][/ul]
+[b]Example:[/b]
+[b]Input:[/b]
+3 1 2
+2 1 4
+7 5 2
+4 2 3
+[b]Output:[/b]
+5
+[b]Explanation:[/b]
+The climb from 2 to 7 is 5 metres, but at most 1 is allowed. The drop from 7 to 4 is 3 metres, but at most 2 is allowed. The best final heights are 5, 6, 4. Raising field 1 by 3 metres costs 3 x 1 = 3, and lowering field 2 by 1 metre costs 1 x 2 = 2, so the total is 5. If field 2 stays at 7, field 1 must be raised to 6 (cost 4) and field 3 to 5 (cost 2), so the total is 6. Lowering field 2 fixes both steps at once. Answer = [b]5.[/b]
+[b]Sample Input[/b]
+3 0 5
+9 3 3
+4 2 4
+6 5 1
+[b]Sample Output[/b]
+2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+===== Toll Stamps =====
+Farhan drives a delivery van between [b]N[/b] cities, numbered 1 to [b]N[/b]. The cities are joined by [b]M[/b] two-way roads, and road [b]i[/b] joins cities [b]u&#91;i&#93;[/b] and [b]v&#91;i&#93;[/b] and has a toll of [b]t&#91;i&#93;[/b] rupees. The toll must be paid every time the road is used, in either direction.
+Farhan has a stamp card that can hold at most [b]K[/b] stamps. It is empty at the start, and it works like this:[ol][li]Each time he pays a toll, he gets 1 stamp. If the card already has [b]K[/b] stamps, he can still pay, but he gets no new stamp.[/li][li]When the card has exactly [b]K[/b] stamps, he may use the next road for free. All [b]K[/b] stamps are then removed, and the free road does not give a stamp.[/li][li]He does not have to use a full card right away. He can keep it and pay for some more roads first.[/li][/ol]
+Farhan can use the same road and visit the same city more than once.
+Find the minimum total toll he has to pay to go from city 1 to city [b]N[/b]. If city [b]N[/b] cannot be reached, print -1.
+
+[b]Input Format:[/b]
+The first line contains three integers [b]N[/b], [b]M[/b] and [b]K[/b].
+Each of the next [b]M[/b] lines contains three integers [b]u&#91;i&#93;[/b], [b]v&#91;i&#93;[/b] and [b]t&#91;i&#93;[/b], describing road [b]i[/b].
+[b]The input format will be read from the STDIN by the candidate.[/b]
+
+[b]Output Format:[/b]
+Print one integer, the minimum total toll, or -1 if city [b]N[/b] cannot be reached.
+[b]The output will be matched to the candidate&#39;s output printed on the STDOUT.[/b]
+
+[b]Constraints:[/b][ul][li]2 &le; [b]N[/b] &le; 5 * 10[sup]4[/sup][/li][li]1 &le; [b]M[/b] &le; 10[sup]5[/sup][/li][li]1 &le; [b]K[/b] &le; 10[/li][li]1 &le; [b]u&#91;i&#93;[/b], [b]v&#91;i&#93;[/b] &le; [b]N[/b], [b]u&#91;i&#93;[/b] &ne; [b]v&#91;i&#93;[/b][/li][li]1 &le; [b]t&#91;i&#93;[/b] &le; 10[sup]9[/sup][/li][li]There can be more than one road between the same two cities.[/li][/ul]
+[b]Example:[/b]
+[b]Input:[/b]
+5 5 2
+1 2 3
+2 3 4
+3 4 2
+4 5 10
+1 4 8
+[b]Output:[/b]
+9
+[b]Explanation:[/b]
+The best route is 1 -&gt; 2 -&gt; 3 -&gt; 4 -&gt; 5. Farhan pays 3 and 4, and now his card is full with 2 stamps. If he uses the card right away on the road 3 - 4, he must pay 10 for the last road, and the total is 3 + 4 + 0 + 10 = 17. Instead he keeps the card, pays 2 for the road 3 - 4, and uses the last road for free. The total is 3 + 4 + 2 + 0 = 9. Answer = [b]9.[/b]
+[b]Sample Input[/b]
+3 2 3
+1 2 1
+2 3 50
+[b]Sample Output[/b]
+3
+
+
+===== Rooftop Tanks =====
+Lakshmi looks after [b]N[/b] rainwater tanks standing in a row on a long rooftop, numbered 1 to [b]N[/b]. Tank [b]i[/b] can hold at most [b]c&#91;i&#93;[/b] litres, and it already has [b]f&#91;i&#93;[/b] litres of water in it.
+She has [b]Q[/b] rain forecasts. Forecast [b]j[/b] says that [b]x&#91;j&#93;[/b] litres of rain will fall into each of the tanks [b]l&#91;j&#93;[/b], [b]l&#91;j&#93;[/b] + 1, ..., [b]r&#91;j&#93;[/b], and no rain will fall into the other tanks. If a tank gets more water than it can hold, it stays full and the extra water is wasted.
+The forecasts are only guesses, so each one is checked separately, starting from the water levels [b]f&#91;i&#93;[/b] given in the input.
+For each forecast, find how many tanks would waste some water, and the total amount of water wasted.
+
+[b]Input Format:[/b]
+The first line contains two integers [b]N[/b] and [b]Q[/b].
+The second line contains [b]N[/b] integers [b]c[1][/b], [b]c[2][/b], ..., [b]c[N][/b].
+The third line contains [b]N[/b] integers [b]f[1][/b], [b]f[2][/b], ..., [b]f[N][/b].
+Each of the next [b]Q[/b] lines contains three integers [b]l&#91;j&#93;[/b], [b]r&#91;j&#93;[/b] and [b]x&#91;j&#93;[/b], describing forecast [b]j[/b].
+[b]The input format will be read from the STDIN by the candidate.[/b]
+
+[b]Output Format:[/b]
+Print [b]Q[/b] lines. The [b]j[/b]-th line contains two integers separated by a space: the number of tanks that waste some water in forecast [b]j[/b], and the total litres wasted.
+[b]The output will be matched to the candidate&#39;s output printed on the STDOUT.[/b]
+
+[b]Constraints:[/b][ul][li]1 &le; [b]N[/b], [b]Q[/b] &le; 2 * 10[sup]5[/sup][/li][li]1 &le; [b]c&#91;i&#93;[/b] &le; 10[sup]9[/sup][/li][li]0 &le; [b]f&#91;i&#93;[/b] &le; [b]c&#91;i&#93;[/b][/li][li]1 &le; [b]l&#91;j&#93;[/b] &le; [b]r&#91;j&#93;[/b] &le; [b]N[/b][/li][li]0 &le; [b]x&#91;j&#93;[/b] &le; 10[sup]9[/sup][/li][/ul]
+[b]Example:[/b]
+[b]Input:[/b]
+5 3
+10 4 8 6 9
+7 4 3 4 2
+1 5 4
+2 4 2
+3 5 1
+[b]Output:[/b]
+3 7
+1 2
+0 0
+[b]Explanation:[/b]
+The free space in the tanks is 3, 0, 5, 2 and 7 litres. Forecast 1 (4 litres into tanks 1 to 5): tank 1 wastes 1, tank 2 wastes 4 and tank 4 wastes 2, so 3 tanks waste 1 + 4 + 2 = 7 litres. Forecast 2 (2 litres into tanks 2 to 4): tank 2 wastes 2. Tank 4 becomes exactly full and wastes nothing, so the answer is 1 2. Forecast 3 (1 litre into tanks 3 to 5): all three tanks have enough space, so the answer is 0 0.
+[b]Sample Input[/b]
+2 2
+5 5
+0 3
+1 2 4
+1 2 4
+[b]Sample Output[/b]
+1 2
+1 2
